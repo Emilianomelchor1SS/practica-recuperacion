@@ -74,5 +74,17 @@ void insertarLista(int valor) {
     insertarLista(50);
     insertarLista(60);
     printf("Cabeza de la lista: %d\n", cabeza->dato);
+    insertarLista(50);
+    insertarLista(60);
+    printf("Cabeza de la lista: %d\n", cabeza->dato);
+
+    printf("Sacando de la pila: %d\n", pop());
+    printf("Sacando de la pila: %d\n", pop());
+    printf("Sacando de la pila: %d\n", pop());
+    printf("Sacando de la pila: %d\n", pop());
+    printf("Intentando sacar de pila vacia: %d\n", pop());
+
+    printf("Intentando sacar de cola vacia: %d\n", desencolar());
+
     return 0;
 }
