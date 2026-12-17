@@ -8,3 +8,7 @@ void push(int valor) {
     tope++;
     pila[tope] = valor;
 }
+int cola[MAX];
+int frente = 0;
+int final = -1;
+int cantidad = 0;
