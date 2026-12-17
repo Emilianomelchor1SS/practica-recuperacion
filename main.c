@@ -35,3 +35,7 @@ void insertarLista(int valor) {
     nuevo->siguiente = cabeza;
     cabeza = nuevo;
 }
+int main() {
+    push(10);
+    push(20);
+    printf("Tope de la pila: %d\n", pila[tope]);
