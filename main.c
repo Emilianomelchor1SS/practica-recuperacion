@@ -39,3 +39,7 @@ int main() {
     push(10);
     push(20);
     printf("Tope de la pila: %d\n", pila[tope]);
+    encolar(30);
+    encolar(40);
+    printf("Primero en salir de la cola: %d\n", desencolar());
+    printf("Siguiente en la cola: %d\n", desencolar());
