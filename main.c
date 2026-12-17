@@ -26,12 +26,20 @@ int frente = 0;
 int final = -1;
 int cantidad = 0;
 void encolar(int valor) {
+    if (cantidad == MAX) {
+        printf("Error: la cola esta llena (overflow)\n");
+        return;
+    }
     final++;
     cola[final] = valor;
     cantidad++;
 }
 
 int desencolar() {
+    if (cantidad == 0) {
+        printf("Error: la cola esta vacia (underflow)\n");
+        return -1;
+    }
     int valor = cola[frente];
     frente++;
     cantidad--;
