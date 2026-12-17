@@ -5,6 +5,10 @@ int pila[MAX];
 int tope = -1;
 
 void push(int valor) {
+    if (tope == MAX - 1) {
+        printf("Error: la pila esta llena (overflow)\n");
+        return;
+    }
     tope++;
     pila[tope] = valor;
 }
