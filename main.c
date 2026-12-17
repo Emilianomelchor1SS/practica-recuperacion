@@ -43,7 +43,11 @@ void insertarLista(int valor) {
     push(40);
     push(50);
     printf("Estado de la pila -> Tope: %d | Valor en tope: %d\n", tope, pila[tope]);
+   encolar(10);
+    encolar(20);
+    encolar(30);
     encolar(40);
+    encolar(50);
     printf("Primero en salir de la cola: %d\n", desencolar());
     printf("Siguiente en la cola: %d\n", desencolar());
     insertarLista(50);
