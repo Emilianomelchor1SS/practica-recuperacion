@@ -35,11 +35,14 @@ void insertarLista(int valor) {
     nuevo->siguiente = cabeza;
     cabeza = nuevo;
 }
-int main() {
+
+  int main() {
     push(10);
     push(20);
-    printf("Tope de la pila: %d\n", pila[tope]);
-    encolar(30);
+    push(30);
+    push(40);
+    push(50);
+    printf("Estado de la pila -> Tope: %d | Valor en tope: %d\n", tope, pila[tope]);
     encolar(40);
     printf("Primero en salir de la cola: %d\n", desencolar());
     printf("Siguiente en la cola: %d\n", desencolar());
