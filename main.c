@@ -24,3 +24,14 @@ int desencolar() {
     cantidad--;
     return valor;
 }
+typedef struct Nodo {
+    int dato;
+    struct Nodo* siguiente;
+} Nodo;
+Nodo* cabeza = NULL;
+void insertarLista(int valor) {
+    Nodo* nuevo = (Nodo*)malloc(sizeof(Nodo));
+    nuevo->dato = valor;
+    nuevo->siguiente = cabeza;
+    cabeza = nuevo;
+}
