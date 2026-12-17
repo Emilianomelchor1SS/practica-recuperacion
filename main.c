@@ -12,3 +12,15 @@ int cola[MAX];
 int frente = 0;
 int final = -1;
 int cantidad = 0;
+void encolar(int valor) {
+    final++;
+    cola[final] = valor;
+    cantidad++;
+}
+
+int desencolar() {
+    int valor = cola[frente];
+    frente++;
+    cantidad--;
+    return valor;
+}
