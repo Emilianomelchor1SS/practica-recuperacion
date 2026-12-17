@@ -43,3 +43,8 @@ int main() {
     encolar(40);
     printf("Primero en salir de la cola: %d\n", desencolar());
     printf("Siguiente en la cola: %d\n", desencolar());
+    insertarLista(50);
+    insertarLista(60);
+    printf("Cabeza de la lista: %d\n", cabeza->dato);
+    return 0;
+}
