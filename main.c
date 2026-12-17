@@ -11,7 +11,16 @@ void push(int valor) {
     }
     tope++;
     pila[tope] = valor;
+}int pop() {
+    if (tope == -1) {
+        printf("Error: la pila esta vacia (underflow)\n");
+        return -1;
+    }
+    int valor = pila[tope];
+    tope--;
+    return valor;
 }
+
 int cola[MAX];
 int frente = 0;
 int final = -1;
